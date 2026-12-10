@@ -1,0 +1,24 @@
+#Please modify KERNEL_DIR, BUILD_DIR
+export KERNEL_DIR=/home/alex/andssd3_kernel/kernel_msm-htc.32
+export SYSTEM_DIR=../../../../out/target/product/zoom2/system
+
+export HOST_PLATFORM=msm
+export ARCH=arm
+export CROSS_COMPILE=arm-eabi-
+
+cd ./platforms/os/linux
+
+make clean
+make CONFIG_FRAME_WARN=8192
+
+#cd ../../../
+
+#mkdir -p $SYSTEM_DIR/modules
+#mkdir -p $SYSTEM_DIR/etc/wifi
+#cp ./platforms/os/linux/tiwlan_drv.ko $SYSTEM_DIR/modules/.
+#cp ./platforms/os/linux/tiwlan.ini $SYSTEM_DIR/etc/wifi/.
+#cp ./external_drivers/zoom2/Linux/sdio/sdio.ko $SYSTEM_DIR/modules/.
+#cp fw/firmware.bin $SYSTEM_DIR/etc/wifi/
+#cp fw/htc_1271fw.bin $SYSTEM_DIR/etc/wifi/
+
+#cd $BUILD_DIR
